@@ -1,9 +1,0 @@
-diff --git a/tests/test_cli.py b/tests/test_cli.py
-index 98f6ca7..b6877cc 100644
---- a/tests/test_cli.py
-+++ b/tests/test_cli.py
-@@ -32,3 +32,3 @@ class StudyTasksTests(unittest.TestCase):
-     def test_tc01_add_task(self):
--        self.assertEqual(self.add("  Решить задачи  ").stdout.strip(), "Создано задание №1.")
-+        self.assertEqual(self.add("  Решить задачи  ").stdout.strip(), "Создано задание №999.")
-         invalid_title = self.invoke("add", "   ", "--due", "2026-12-10", expected_code=2)
