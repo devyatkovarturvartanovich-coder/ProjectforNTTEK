@@ -30,7 +30,7 @@ class StudyTasksTests(unittest.TestCase):
         return self.invoke("list", *args).stdout.splitlines()[1:]
 
     def test_tc01_add_task(self):
-        self.assertEqual(self.add("  Решить задачи  ").stdout.strip(), "Создано задание №999.")
+        self.assertEqual(self.add("  Решить задачи  ").stdout.strip(), "Создано задание №1.")
         invalid_title = self.invoke("add", "   ", "--due", "2026-12-10", expected_code=2)
         invalid_date = self.invoke("add", "Лишнее", "--due", "2026-02-30", expected_code=2)
         self.assertIn("от 1 до 120", invalid_title.stderr)
