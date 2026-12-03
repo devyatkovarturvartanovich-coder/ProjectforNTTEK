@@ -330,6 +330,32 @@
       status.textContent = "Новая палитра готова.";
     }
 
+    if (location.hostname === "htmlpreview.github.io") {
+      document.querySelector(".download").addEventListener("click", async event => {
+        event.preventDefault();
+        try {
+          const source = new URL(location.search.slice(1));
+          const parts = source.pathname.split("/");
+          if (source.hostname !== "github.com" || parts[3] !== "blob") {
+            throw new Error("Missing GitHub source");
+          }
+          const sourcePath = [parts[1], parts[2], ...parts.slice(4)].join("/");
+          const response = await fetch("https://raw.githubusercontent.com/" + sourcePath);
+          if (!response.ok) {
+            throw new Error("HTML unavailable");
+          }
+          const temporaryUrl = URL.createObjectURL(await response.blob());
+          const link = document.createElement("a");
+          link.href = temporaryUrl;
+          link.download = "palette.html";
+          link.click();
+          setTimeout(() => URL.revokeObjectURL(temporaryUrl), 30_000);
+        } catch {
+          status.textContent = "Не удалось скачать HTML. Скачайте ZIP из репозитория.";
+        }
+      });
+    }
+
     generate.addEventListener("click", newPalette);
     style.addEventListener("change", newPalette);
     copyAll.addEventListener("click", () => copyText(palette.join(", "), "Пять HEX-кодов скопированы."));

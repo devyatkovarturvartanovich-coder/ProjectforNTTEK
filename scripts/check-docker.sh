@@ -7,9 +7,16 @@ base=http://127.0.0.1:8180
 
 docker build --tag "$image" .
 docker run --rm --detach --name "$container" --publish 127.0.0.1:8180:8080 "$image"
-trap 'docker stop "$container" >/dev/null' EXIT
+finish() {
+  local result=$?
+  if [ "$result" -ne 0 ]; then
+    docker logs "$container" >&2
+  fi
+  docker stop "$container" >/dev/null || true
+}
+trap finish EXIT
 
-curl -fsS --retry 8 --retry-connrefused --retry-delay 1 --max-time 5 "$base/" |
+curl -fsS --retry 12 --retry-all-errors --retry-delay 1 --max-time 5 "$base/" |
   grep 'data-runtime="java"'
 printf '%s\n' 'Docker: Java page HTTP 200'
 curl -fsS "$base/styles.css" | cmp - styles.css
