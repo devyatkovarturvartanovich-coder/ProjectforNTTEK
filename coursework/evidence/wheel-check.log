@@ -1,0 +1,13 @@
+Processing /workspace/work/study-ci/artifact-smoke/study_tasks-1.0.0-py3-none-any.whl
+Installing collected packages: study-tasks
+Successfully installed study-tasks-1.0.0
+test_tc01_add_task (test_cli.StudyTasksTests.test_tc01_add_task) ... ok
+test_tc02_list_and_filter (test_cli.StudyTasksTests.test_tc02_list_and_filter) ... ok
+test_tc03_complete_task (test_cli.StudyTasksTests.test_tc03_complete_task) ... ok
+test_tc04_reschedule_task (test_cli.StudyTasksTests.test_tc04_reschedule_task) ... ok
+test_tc05_delete_task (test_cli.StudyTasksTests.test_tc05_delete_task) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.853s
+
+OK

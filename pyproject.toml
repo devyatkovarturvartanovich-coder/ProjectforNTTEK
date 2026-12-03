@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools==80.9.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "study-tasks"
+version = "1.0.0"
+description = "Local command-line tracker for coursework deadlines"
+requires-python = ">=3.12"
+readme = "README.md"
+
+[project.scripts]
+study-tasks = "study_tasks.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

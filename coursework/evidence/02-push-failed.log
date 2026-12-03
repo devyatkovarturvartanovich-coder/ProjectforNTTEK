@@ -1,0 +1,83 @@
+Event: push
+Git commit: 10874370bfb3d51e9af0fba486d801b9c9746ab1
+Started: 2026-12-03 14:53:26 +0500
+time="2026-12-03T14:53:26+05:00" level=info msg="Using docker host 'unix:///var/run/docker.sock', and daemon socket '-'"
+time="2026-12-03T14:53:26+05:00" level=info msg="Start server on http://127.0.0.1:34567"
+[CI/Test] ⭐ Run Set up job
+[CI/Test]   ✅  Success - Set up job
+[CI/Test]   ☁  git clone 'https://github.com/actions/setup-python' # ref=v6
+[CI/Test] ⭐ Run Main actions/checkout@v6
+[CI/Test]   ✅  Success - Main actions/checkout@v6 [12.66588ms]
+[CI/Test] ⭐ Run Main actions/setup-python@v6
+[CI/Test]   ❓  ::group::Installed versions
+[CI/Test]   | Successfully set up CPython (3.12.14)
+[CI/Test]   ❓  ::endgroup::
+[CI/Test]   ❓ add-matcher /workspace/work/study-ci/action-cache/24f58aed172b270a/act/actions/actions-setup-python@v6/.github/python.json
+[CI/Test]   ✅  Success - Main actions/setup-python@v6 [625.959839ms]
+[CI/Test]   ⚙  ::set-env:: LD_LIBRARY_PATH=/workspace/work/study-ci/python-cache/Python/3.12.14/x64/lib
+[CI/Test]   ⚙  ::set-env:: pythonLocation=/workspace/work/study-ci/python-cache/Python/3.12.14/x64
+[CI/Test]   ⚙  ::set-env:: PKG_CONFIG_PATH=/workspace/work/study-ci/python-cache/Python/3.12.14/x64/lib/pkgconfig
+[CI/Test]   ⚙  ::set-env:: Python_ROOT_DIR=/workspace/work/study-ci/python-cache/Python/3.12.14/x64
+[CI/Test]   ⚙  ::set-env:: Python2_ROOT_DIR=/workspace/work/study-ci/python-cache/Python/3.12.14/x64
+[CI/Test]   ⚙  ::set-env:: Python3_ROOT_DIR=/workspace/work/study-ci/python-cache/Python/3.12.14/x64
+[CI/Test]   ⚙  ::set-output:: python-version=3.12.14
+[CI/Test]   ⚙  ::set-output:: python-path=/workspace/work/study-ci/python-cache/Python/3.12.14/x64/bin/python
+[CI/Test]   ⚙  ::add-path:: /workspace/work/study-ci/python-cache/Python/3.12.14/x64
+[CI/Test]   ⚙  ::add-path:: /workspace/work/study-ci/python-cache/Python/3.12.14/x64/bin
+[CI/Test] ⭐ Run Main Install dependencies and project
+[CI/Test]   | Requirement already satisfied: build==1.3.0 in /workspace/work/study-ci/python-cache/Python/3.12.14/x64/lib/python3.12/site-packages (from -r requirements-ci.txt (line 1)) (1.3.0)
+[CI/Test]   | Requirement already satisfied: setuptools==80.9.0 in /workspace/work/study-ci/python-cache/Python/3.12.14/x64/lib/python3.12/site-packages (from -r requirements-ci.txt (line 2)) (80.9.0)
+[CI/Test]   | Requirement already satisfied: packaging>=19.1 in /workspace/work/study-ci/python-cache/Python/3.12.14/x64/lib/python3.12/site-packages (from build==1.3.0->-r requirements-ci.txt (line 1)) (26.4)
+[CI/Test]   | Requirement already satisfied: pyproject_hooks in /workspace/work/study-ci/python-cache/Python/3.12.14/x64/lib/python3.12/site-packages (from build==1.3.0->-r requirements-ci.txt (line 1)) (1.3.3)
+[CI/Test]   |
+[CI/Test]   | [notice] A new release of pip is available: 25.0.1 -> 26.3
+[CI/Test]   | [notice] To update, run: pip install --upgrade pip
+[CI/Test]   | Processing /workspace/work/study-ci/action-cache/24f58aed172b270a/hostexecutor
+[CI/Test]   |   Preparing metadata (pyproject.toml) ... - done
+[CI/Test]   | Building wheels for collected packages: study-tasks
+[CI/Test]   |   Building wheel for study-tasks (pyproject.toml) ... - done
+[CI/Test]   |   Created wheel for study-tasks: filename=study_tasks-1.0.0-py3-none-any.whl size=3970 sha256=a87d09866a65e4bdcad9be1222ce3b5a8ec890b112c0c3bf33d04f454724517c
+[CI/Test]   |   Stored in directory: /tmp/pip-ephem-wheel-cache-uqfc4y10/wheels/d7/97/2a/82b1a0d34b3d51c816fbc488ab680d7eb13599cec11d8dfb6b
+[CI/Test]   | Successfully built study-tasks
+[CI/Test]   | Installing collected packages: study-tasks
+[CI/Test]   |   Attempting uninstall: study-tasks
+[CI/Test]   |     Found existing installation: study-tasks 1.0.0
+[CI/Test]   |     Uninstalling study-tasks-1.0.0:
+[CI/Test]   |       Successfully uninstalled study-tasks-1.0.0
+[CI/Test]   | Successfully installed study-tasks-1.0.0
+[CI/Test]   |
+[CI/Test]   | [notice] A new release of pip is available: 25.0.1 -> 26.3
+[CI/Test]   | [notice] To update, run: pip install --upgrade pip
+[CI/Test]   ✅  Success - Main Install dependencies and project [1.329934038s]
+[CI/Test] ⭐ Run Main Run functional tests
+[CI/Test]   | test_tc01_add_task (test_cli.StudyTasksTests.test_tc01_add_task) ... FAIL
+[CI/Test]   | test_tc02_list_and_filter (test_cli.StudyTasksTests.test_tc02_list_and_filter) ... ok
+[CI/Test]   | test_tc03_complete_task (test_cli.StudyTasksTests.test_tc03_complete_task) ... ok
+[CI/Test]   | test_tc04_reschedule_task (test_cli.StudyTasksTests.test_tc04_reschedule_task) ... ok
+[CI/Test]   | test_tc05_delete_task (test_cli.StudyTasksTests.test_tc05_delete_task) ... ok
+[CI/Test]   |
+[CI/Test]   | ======================================================================
+[CI/Test]   | FAIL: test_tc01_add_task (test_cli.StudyTasksTests.test_tc01_add_task)
+[CI/Test]   | ----------------------------------------------------------------------
+[CI/Test]   | Traceback (most recent call last):
+[CI/Test]   |   File "/workspace/work/study-ci/action-cache/24f58aed172b270a/hostexecutor/tests/test_cli.py", line 33, in test_tc01_add_task
+[CI/Test]   |     self.assertEqual(self.add("  Решить задачи  ").stdout.strip(), "Создано задание №999.")
+[CI/Test]   | AssertionError: 'Создано задание №1.' != 'Создано задание №999.'
+[CI/Test]   | - Создано задание №1.
+[CI/Test]   | ?                  ^
+[CI/Test]   | + Создано задание №999.
+[CI/Test]   | ?                  ^^^
+[CI/Test]   |
+[CI/Test]   |
+[CI/Test]   | ----------------------------------------------------------------------
+[CI/Test]   | Ran 5 tests in 0.680s
+[CI/Test]   |
+[CI/Test]   | FAILED (failures=1)
+[CI/Test]   ❌  Failure - Main Run functional tests [751.482286ms]
+[CI/Test] exit status 1
+[CI/Test] ⭐ Run Complete job
+[CI/Test]   ✅  Success - Complete job
+[CI/Test] 🏁  Job failed
+Error: Job 'Test' failed
+act exit code: 1
+Finished: 2026-12-03 14:53:29 +0500
