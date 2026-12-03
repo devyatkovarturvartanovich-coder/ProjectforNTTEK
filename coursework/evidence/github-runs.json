@@ -1,0 +1,118 @@
+[
+  {
+    "id": 47082675388,
+    "event": "push",
+    "head_sha": "111e64734a1e78322d874f86c437eae226c13621",
+    "html_url": "https://github.com/devyatkovarturvartanovich-coder/ProjectforNTTEK/actions/runs/47082675388",
+    "run_started_at": "2026-12-03T10:06:10Z",
+    "updated_at": "2026-12-03T10:06:47Z",
+    "status": "completed",
+    "conclusion": "success",
+    "jobs": [
+      {
+        "name": "Test",
+        "conclusion": "success",
+        "html_url": "https://github.com/devyatkovarturvartanovich-coder/ProjectforNTTEK/actions/runs/47082675388/job/144170410843"
+      },
+      {
+        "name": "Package",
+        "conclusion": "success",
+        "html_url": "https://github.com/devyatkovarturvartanovich-coder/ProjectforNTTEK/actions/runs/47082675388/job/144170628083"
+      }
+    ],
+    "artifacts": [
+      {
+        "id": 15706383060,
+        "name": "study-tasks-wheel",
+        "size_in_bytes": 3545,
+        "digest": "sha256:d1b1fb12fec56068b9caf206e0198c1f5b482ca27aac44f00a908b78ac3c3f5e",
+        "expires_at": "2027-03-03T10:06:11Z"
+      }
+    ]
+  },
+  {
+    "id": 47082839828,
+    "event": "push",
+    "head_sha": "866e0de614886716b565bbf2ee73eeaaaf046637",
+    "html_url": "https://github.com/devyatkovarturvartanovich-coder/ProjectforNTTEK/actions/runs/47082839828",
+    "run_started_at": "2026-12-03T10:07:08Z",
+    "updated_at": "2026-12-03T10:07:20Z",
+    "status": "completed",
+    "conclusion": "failure",
+    "jobs": [
+      {
+        "name": "Test",
+        "conclusion": "failure",
+        "html_url": "https://github.com/devyatkovarturvartanovich-coder/ProjectforNTTEK/actions/runs/47082839828/job/144170981473"
+      },
+      {
+        "name": "Package",
+        "conclusion": "skipped",
+        "html_url": "https://github.com/devyatkovarturvartanovich-coder/ProjectforNTTEK/actions/runs/47082839828/job/144171092304"
+      }
+    ],
+    "artifacts": []
+  },
+  {
+    "id": 47082980922,
+    "event": "push",
+    "head_sha": "4e1c129feb31a9855fdb84af811cbe70af490997",
+    "html_url": "https://github.com/devyatkovarturvartanovich-coder/ProjectforNTTEK/actions/runs/47082980922",
+    "run_started_at": "2026-12-03T10:07:58Z",
+    "updated_at": "2026-12-03T10:08:38Z",
+    "status": "completed",
+    "conclusion": "success",
+    "jobs": [
+      {
+        "name": "Test",
+        "conclusion": "success",
+        "html_url": "https://github.com/devyatkovarturvartanovich-coder/ProjectforNTTEK/actions/runs/47082980922/job/144171471169"
+      },
+      {
+        "name": "Package",
+        "conclusion": "success",
+        "html_url": "https://github.com/devyatkovarturvartanovich-coder/ProjectforNTTEK/actions/runs/47082980922/job/144171597239"
+      }
+    ],
+    "artifacts": [
+      {
+        "id": 15706907396,
+        "name": "study-tasks-wheel",
+        "size_in_bytes": 3545,
+        "digest": "sha256:c1478996a28d57d51b9b52c1cd40d8a4025ef37901093f4bca2076a3f6e32f44",
+        "expires_at": "2027-03-03T10:07:58Z"
+      }
+    ]
+  },
+  {
+    "id": 47083031587,
+    "event": "pull_request",
+    "head_sha": "4e1c129feb31a9855fdb84af811cbe70af490997",
+    "html_url": "https://github.com/devyatkovarturvartanovich-coder/ProjectforNTTEK/actions/runs/47083031587",
+    "run_started_at": "2026-12-03T10:08:17Z",
+    "updated_at": "2026-12-03T10:09:09Z",
+    "status": "completed",
+    "conclusion": "success",
+    "jobs": [
+      {
+        "name": "Test",
+        "conclusion": "success",
+        "html_url": "https://github.com/devyatkovarturvartanovich-coder/ProjectforNTTEK/actions/runs/47083031587/job/144171647612"
+      },
+      {
+        "name": "Package",
+        "conclusion": "success",
+        "html_url": "https://github.com/devyatkovarturvartanovich-coder/ProjectforNTTEK/actions/runs/47083031587/job/144171900603"
+      }
+    ],
+    "artifacts": [
+      {
+        "id": 15706903789,
+        "name": "study-tasks-wheel",
+        "size_in_bytes": 3545,
+        "digest": "sha256:ee71ef3d71c7a6325a32cfbce75e078bc25ca8c00fec1aa0f6f32825cfdf89bb",
+        "expires_at": "2027-03-03T10:08:17Z"
+      }
+    ]
+  }
+]

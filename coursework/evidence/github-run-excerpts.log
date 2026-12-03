@@ -1,0 +1,36 @@
+https://github.com/devyatkovarturvartanovich-coder/ProjectforNTTEK/actions/runs/47082675388
+Test	Run functional tests	2026-12-03T10:06:31.1199657Z test_tc01_add_task (test_cli.StudyTasksTests.test_tc01_add_task) ... ok
+Test	Run functional tests	2026-12-03T10:06:31.3276170Z test_tc02_list_and_filter (test_cli.StudyTasksTests.test_tc02_list_and_filter) ... ok
+Test	Run functional tests	2026-12-03T10:06:31.4572683Z test_tc03_complete_task (test_cli.StudyTasksTests.test_tc03_complete_task) ... ok
+Test	Run functional tests	2026-12-03T10:06:31.6111102Z test_tc04_reschedule_task (test_cli.StudyTasksTests.test_tc04_reschedule_task) ... ok
+Test	Run functional tests	2026-12-03T10:06:31.7364732Z test_tc05_delete_task (test_cli.StudyTasksTests.test_tc05_delete_task) ... ok
+Test	Run functional tests	2026-12-03T10:06:31.7365640Z Ran 5 tests in 0.758s
+Package	Upload wheel	2026-12-03T10:06:44.7391458Z Artifact study-tasks-wheel has been successfully uploaded! Final size is 3545 bytes. Artifact ID is 15706383060
+
+https://github.com/devyatkovarturvartanovich-coder/ProjectforNTTEK/actions/runs/47082839828
+Test	Run functional tests	2026-12-03T10:07:17.7943082Z test_tc01_add_task (test_cli.StudyTasksTests.test_tc01_add_task) ... FAIL
+Test	Run functional tests	2026-12-03T10:07:18.2155782Z test_tc02_list_and_filter (test_cli.StudyTasksTests.test_tc02_list_and_filter) ... ok
+Test	Run functional tests	2026-12-03T10:07:18.3671957Z test_tc03_complete_task (test_cli.StudyTasksTests.test_tc03_complete_task) ... ok
+Test	Run functional tests	2026-12-03T10:07:18.5516418Z test_tc04_reschedule_task (test_cli.StudyTasksTests.test_tc04_reschedule_task) ... ok
+Test	Run functional tests	2026-12-03T10:07:18.7039305Z test_tc05_delete_task (test_cli.StudyTasksTests.test_tc05_delete_task) ... ok
+Test	Run functional tests	2026-12-03T10:07:18.7050291Z AssertionError: 'Создано задание №1.' != 'Создано задание №999.'
+Test	Run functional tests	2026-12-03T10:07:18.7052060Z Ran 5 tests in 0.948s
+Test	Run functional tests	2026-12-03T10:07:18.7052306Z FAILED (failures=1)
+
+https://github.com/devyatkovarturvartanovich-coder/ProjectforNTTEK/actions/runs/47082980922
+Test	Run functional tests	2026-12-03T10:08:08.5307196Z test_tc01_add_task (test_cli.StudyTasksTests.test_tc01_add_task) ... ok
+Test	Run functional tests	2026-12-03T10:08:08.7872683Z test_tc02_list_and_filter (test_cli.StudyTasksTests.test_tc02_list_and_filter) ... ok
+Test	Run functional tests	2026-12-03T10:08:09.0036702Z test_tc03_complete_task (test_cli.StudyTasksTests.test_tc03_complete_task) ... ok
+Test	Run functional tests	2026-12-03T10:08:09.1954696Z test_tc04_reschedule_task (test_cli.StudyTasksTests.test_tc04_reschedule_task) ... ok
+Test	Run functional tests	2026-12-03T10:08:09.3698664Z test_tc05_delete_task (test_cli.StudyTasksTests.test_tc05_delete_task) ... ok
+Test	Run functional tests	2026-12-03T10:08:09.3700035Z Ran 5 tests in 0.994s
+Package	Upload wheel	2026-12-03T10:08:34.8322354Z Artifact study-tasks-wheel has been successfully uploaded! Final size is 3545 bytes. Artifact ID is 15706907396
+
+https://github.com/devyatkovarturvartanovich-coder/ProjectforNTTEK/actions/runs/47083031587
+Test	Run functional tests	2026-12-03T10:08:39.6847565Z test_tc01_add_task (test_cli.StudyTasksTests.test_tc01_add_task) ... ok
+Test	Run functional tests	2026-12-03T10:08:39.8861088Z test_tc02_list_and_filter (test_cli.StudyTasksTests.test_tc02_list_and_filter) ... ok
+Test	Run functional tests	2026-12-03T10:08:40.0139134Z test_tc03_complete_task (test_cli.StudyTasksTests.test_tc03_complete_task) ... ok
+Test	Run functional tests	2026-12-03T10:08:40.1641698Z test_tc04_reschedule_task (test_cli.StudyTasksTests.test_tc04_reschedule_task) ... ok
+Test	Run functional tests	2026-12-03T10:08:40.2899589Z test_tc05_delete_task (test_cli.StudyTasksTests.test_tc05_delete_task) ... ok
+Test	Run functional tests	2026-12-03T10:08:40.2901526Z Ran 5 tests in 0.716s
+Package	Upload wheel	2026-12-03T10:09:06.1840954Z Artifact study-tasks-wheel has been successfully uploaded! Final size is 3545 bytes. Artifact ID is 15706903789
