@@ -1,0 +1,7 @@
+*
+!Dockerfile
+!src/
+!src/PaletteServer.java
+!app.html
+!index.html
+!styles.css

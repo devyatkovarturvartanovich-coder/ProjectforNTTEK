@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Пять сочетающихся цветов в один клик. Выберите стиль, создайте палитру и скопируйте HEX-коды.">
+  <title>Конструктор палитр</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <header class="top frame">
+    <div class="brand">
+      <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+      Конструктор палитр
+    </div>
+    <a class="download" href="./index.html" download="palette.html">Скачать HTML</a>
+  </header>
+
+  <main class="frame">
+    <div class="intro">
+      <h1>Генератор палитр</h1>
+      <p>Подберите пять сочетающихся цветов для презентации, сайта или рисунка.</p>
+    </div>
+    <section class="panel" aria-label="Цветовая палитра">
+      <div class="controls">
+        <div class="field">
+          <label for="style">Стиль</label>
+          <select id="style">
+            <option value="balanced">Сбалансированный</option>
+            <option value="bright">Яркий</option>
+            <option value="soft">Пастельный</option>
+          </select>
+        </div>
+        <button class="generate" type="button" id="generate">Новая палитра</button>
+      </div>
+      <div class="swatches" id="swatches"></div>
+      <div class="panel-bottom">
+        <p class="hint">Нажмите на цвет, чтобы скопировать его HEX-код.</p>
+        <button class="copy-all" type="button" id="copy-all">Скопировать все</button>
+      </div>
+    </section>
+    <p class="status" id="status" role="status"></p>
+  </main>
+
+  <script>
+    "use strict";
+
+    const styles = {
+      balanced: [[-14, 33, 30], [-5, 39, 50], [9, 54, 65], [31, 65, 77], [56, 48, 86]],
+      bright: [[-25, 68, 37], [0, 76, 53], [22, 87, 62], [49, 90, 71], [78, 70, 83]],
+      soft: [[-20, 33, 68], [-8, 41, 76], [14, 53, 82], [36, 57, 87], [58, 52, 92]],
+    };
+    let palette = ["#56386A", "#9864A6", "#DB95B4", "#F2C2AE", "#F8E2BF"];
+    let previousHue = -1;
+
+    const style = document.querySelector("#style");
+    const swatches = document.querySelector("#swatches");
+    const status = document.querySelector("#status");
+    const generate = document.querySelector("#generate");
+    const copyAll = document.querySelector("#copy-all");
+
+    function hslToHex(hue, saturation, lightness) {
+      const wrappedHue = ((hue % 360) + 360) % 360;
+      const light = lightness / 100;
+      const amplitude = saturation / 100 * Math.min(light, 1 - light);
+
+      function component(offset) {
+        const step = (offset + wrappedHue / 30) % 12;
+        const value = light - amplitude * Math.max(-1, Math.min(step - 3, 9 - step, 1));
+        return Math.round(255 * value).toString(16).padStart(2, "0");
+      }
+
+      return ("#" + component(0) + component(8) + component(4)).toUpperCase();
+    }
+
+    async function copyText(value, message) {
+      try {
+        try {
+          await navigator.clipboard.writeText(value);
+        } catch {
+          const field = document.createElement("textarea");
+          const focused = document.activeElement;
+          field.value = value;
+          field.style.position = "fixed";
+          field.style.opacity = "0";
+          document.body.append(field);
+          try {
+            field.select();
+            if (!document.execCommand("copy")) {
+              throw new Error("Clipboard unavailable");
+            }
+          } finally {
+            field.remove();
+            focused?.focus();
+          }
+        }
+        status.textContent = message;
+      } catch {
+        status.textContent = "Буфер обмена недоступен. HEX-коды показаны под цветами.";
+      }
+    }
+
+    function makeSwatch() {
+      const button = document.createElement("button");
+      button.type = "button";
+      button.className = "swatch";
+      button.innerHTML = '<span class="color" aria-hidden="true"></span><span class="code"><span class="hex"></span><span class="copy-icon" aria-hidden="true"></span></span>';
+      const color = button.querySelector(".color");
+      const hex = button.querySelector(".hex");
+      button.addEventListener("click", () => {
+        copyText(hex.textContent, "Скопирован цвет " + hex.textContent);
+      });
+      swatches.append(button);
+      return { button, color, hex };
+    }
+
+    const cards = palette.map(makeSwatch);
+
+    function render() {
+      palette.forEach((value, index) => {
+        const { button, color, hex } = cards[index];
+        color.style.setProperty("--swatch", value);
+        hex.textContent = value;
+        button.setAttribute("aria-label", "Скопировать цвет " + value);
+      });
+    }
+
+    async function newPalette() {
+      if (document.documentElement.dataset.runtime === "java") {
+        generate.disabled = true;
+        style.disabled = true;
+        try {
+          const query = new URLSearchParams({ style: style.value, hue: previousHue });
+          const response = await fetch("./api/palette?" + query);
+          if (!response.ok) {
+            throw new Error("Palette unavailable");
+          }
+          const result = await response.json();
+          previousHue = result.hue;
+          palette = result.colors;
+        } catch {
+          status.textContent = "Не удалось создать палитру. Попробуйте ещё раз.";
+          return;
+        } finally {
+          generate.disabled = false;
+          style.disabled = false;
+        }
+      } else {
+        const step = 18 + Math.floor(Math.random() * 325);
+        previousHue = (previousHue + step) % 360;
+        palette = styles[style.value].map(([offset, saturation, lightness]) =>
+          hslToHex(previousHue + offset, saturation, lightness)
+        );
+      }
+      render();
+      status.textContent = "Новая палитра готова.";
+    }
+
+    generate.addEventListener("click", newPalette);
+    style.addEventListener("change", newPalette);
+    copyAll.addEventListener("click", () => copyText(palette.join(", "), "Пять HEX-кодов скопированы."));
+    render();
+  </script>
+</body>
+</html>

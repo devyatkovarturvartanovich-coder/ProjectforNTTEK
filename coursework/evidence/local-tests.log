@@ -1,0 +1,16 @@
+
+> palette-builder@1.0.0 test
+> playwright test
+
+
+Running 5 tests using 1 worker
+
+(node:6415) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓  1 tests/palette.spec.mjs:26:1 › TC-01 creates a new palette of five colors (733ms)
+  ✓  2 tests/palette.spec.mjs:40:1 › TC-02 applies the chosen palette style (551ms)
+  ✓  3 tests/palette.spec.mjs:59:1 › TC-03 copies an individual HEX code to the clipboard (409ms)
+  ✓  4 tests/palette.spec.mjs:68:1 › TC-04 copies all five current HEX codes in order (760ms)
+  ✓  5 tests/palette.spec.mjs:83:1 › TC-05 opens the downloaded standalone HTML offline (505ms)
+
+  5 passed (5.6s)
