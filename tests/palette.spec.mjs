@@ -24,7 +24,7 @@ test("TC-01 creates a new palette of five colors", async ({ page }, testInfo) =>
   expect(new Set(updated).size).toBe(5);
   expect(updated.every(code => hexCode.test(code))).toBe(true);
   expect(updated).not.toEqual(initial);
-  await page.screenshot({ path: testInfo.outputPath("palette.png"), fullPage: true });
+  await page.screenshot({ path: testInfo.outputPath("palette.png"), fullPage: true, animations: "disabled" });
 });
 
 test("TC-02 applies the chosen palette style", async ({ page }) => {
