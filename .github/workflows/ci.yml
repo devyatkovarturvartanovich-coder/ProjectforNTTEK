@@ -28,6 +28,8 @@ jobs:
         run: npx playwright install --with-deps --only-shell chromium
       - name: Run browser tests
         run: npm test
+      - name: Build and verify Docker image
+        run: bash scripts/check-docker.sh
       - name: Upload browser screenshot
         uses: actions/upload-artifact@v7
         with:

@@ -1,0 +1,53 @@
+https://github.com/devyatkovarturvartanovich-coder/ProjectforNTTEK/actions/runs/47088589193
+Test	Run browser tests	2026-12-03T10:42:10.1737245Z   ✓  1 tests/palette.spec.mjs:26:1 › TC-01 creates a new palette of five colors (404ms)
+Test	Run browser tests	2026-12-03T10:42:10.4790469Z   ✓  2 tests/palette.spec.mjs:40:1 › TC-02 applies the chosen palette style (288ms)
+Test	Run browser tests	2026-12-03T10:42:10.6970284Z   ✓  3 tests/palette.spec.mjs:59:1 › TC-03 copies an individual HEX code to the clipboard (204ms)
+Test	Run browser tests	2026-12-03T10:42:11.0108615Z   ✓  4 tests/palette.spec.mjs:68:1 › TC-04 copies all five current HEX codes in order (302ms)
+Test	Run browser tests	2026-12-03T10:42:11.3450824Z   ✓  5 tests/palette.spec.mjs:83:1 › TC-05 opens the downloaded standalone HTML offline (319ms)
+Test	Run browser tests	2026-12-03T10:42:11.4010490Z   5 passed (6.4s)
+Test	Upload browser screenshot	2026-12-03T10:42:12.3454178Z Artifact palette-screenshot has been successfully uploaded! Final size is 167396 bytes. Artifact ID is 15708917870
+Package	Upload offline HTML	2026-12-03T10:42:20.9929358Z Artifact palette-html has been successfully uploaded! Final size is 4283 bytes. Artifact ID is 15710510358
+
+https://github.com/devyatkovarturvartanovich-coder/ProjectforNTTEK/actions/runs/47088929341
+Test	Run browser tests	2026-12-03T10:44:37.7438696Z   ✘  1 tests/palette.spec.mjs:26:1 › TC-01 creates a new palette of five colors (218ms)
+Test	Run browser tests	2026-12-03T10:44:38.3664254Z   ✓  2 tests/palette.spec.mjs:40:1 › TC-02 applies the chosen palette style (271ms)
+Test	Run browser tests	2026-12-03T10:44:38.5504102Z   ✓  3 tests/palette.spec.mjs:59:1 › TC-03 copies an individual HEX code to the clipboard (174ms)
+Test	Run browser tests	2026-12-03T10:44:38.8320139Z   ✓  4 tests/palette.spec.mjs:68:1 › TC-04 copies all five current HEX codes in order (273ms)
+Test	Run browser tests	2026-12-03T10:44:39.1093779Z   ✓  5 tests/palette.spec.mjs:83:1 › TC-05 opens the downloaded standalone HTML offline (270ms)
+Test	Run browser tests	2026-12-03T10:44:39.1416454Z   1) tests/palette.spec.mjs:26:1 › TC-01 creates a new palette of five colors ──────────────────────
+Test	Run browser tests	2026-12-03T10:44:39.1417212Z     Expected length: 6
+Test	Run browser tests	2026-12-03T10:44:39.1417411Z     Received length: 5
+Test	Run browser tests	2026-12-03T10:44:39.1421362Z     Error Context: test-results/palette-TC-01-creates-a-new-palette-of-five-colors/error-context.md
+Test	Run browser tests	2026-12-03T10:44:39.1421743Z   1 failed
+Test	Run browser tests	2026-12-03T10:44:39.1422132Z     tests/palette.spec.mjs:26:1 › TC-01 creates a new palette of five colors ───────────────────────
+Test	Run browser tests	2026-12-03T10:44:39.1422457Z   4 passed (9.1s)
+
+https://github.com/devyatkovarturvartanovich-coder/ProjectforNTTEK/actions/runs/47089647370
+Test	Run browser tests	2026-12-03T10:48:41.5316548Z   ✓  1 tests/palette.spec.mjs:26:1 › TC-01 creates a new palette of five colors (377ms)
+Test	Run browser tests	2026-12-03T10:48:41.8225884Z   ✓  2 tests/palette.spec.mjs:40:1 › TC-02 applies the chosen palette style (281ms)
+Test	Run browser tests	2026-12-03T10:48:42.0302086Z   ✓  3 tests/palette.spec.mjs:59:1 › TC-03 copies an individual HEX code to the clipboard (198ms)
+Test	Run browser tests	2026-12-03T10:48:42.3464684Z   ✓  4 tests/palette.spec.mjs:68:1 › TC-04 copies all five current HEX codes in order (303ms)
+Test	Run browser tests	2026-12-03T10:48:42.6444078Z   ✓  5 tests/palette.spec.mjs:83:1 › TC-05 opens the downloaded standalone HTML offline (287ms)
+Test	Run browser tests	2026-12-03T10:48:42.6980569Z   5 passed (5.7s)
+Test	Build and verify Docker image	2026-12-03T10:48:57.6633614Z Docker: Java page HTTP 200
+Test	Build and verify Docker image	2026-12-03T10:48:57.6724147Z Docker: CSS matches the source file
+Test	Build and verify Docker image	2026-12-03T10:48:57.6916602Z Docker: invalid style HTTP 400
+Test	Build and verify Docker image	2026-12-03T10:48:57.6994264Z Docker: offline HTML matches the source file
+Test	Build and verify Docker image	2026-12-03T10:48:57.7120826Z PaletteServer listening on port 8080
+Test	Upload browser screenshot	2026-12-03T10:48:59.5370490Z Artifact palette-screenshot has been successfully uploaded! Final size is 167466 bytes. Artifact ID is 15710682399
+Package	Upload offline HTML	2026-12-03T10:49:07.8208933Z Artifact palette-html has been successfully uploaded! Final size is 4643 bytes. Artifact ID is 15710032945
+
+https://github.com/devyatkovarturvartanovich-coder/ProjectforNTTEK/actions/runs/47089654715
+Test	Run browser tests	2026-12-03T10:48:38.8734797Z   ✓  1 tests/palette.spec.mjs:26:1 › TC-01 creates a new palette of five colors (390ms)
+Test	Run browser tests	2026-12-03T10:48:39.1671946Z   ✓  2 tests/palette.spec.mjs:40:1 › TC-02 applies the chosen palette style (276ms)
+Test	Run browser tests	2026-12-03T10:48:39.4017518Z   ✓  3 tests/palette.spec.mjs:59:1 › TC-03 copies an individual HEX code to the clipboard (220ms)
+Test	Run browser tests	2026-12-03T10:48:39.7339503Z   ✓  4 tests/palette.spec.mjs:68:1 › TC-04 copies all five current HEX codes in order (320ms)
+Test	Run browser tests	2026-12-03T10:48:40.0637894Z   ✓  5 tests/palette.spec.mjs:83:1 › TC-05 opens the downloaded standalone HTML offline (316ms)
+Test	Run browser tests	2026-12-03T10:48:40.1168100Z   5 passed (7.8s)
+Test	Build and verify Docker image	2026-12-03T10:48:48.3973564Z Docker: Java page HTTP 200
+Test	Build and verify Docker image	2026-12-03T10:48:48.4054648Z Docker: CSS matches the source file
+Test	Build and verify Docker image	2026-12-03T10:48:48.4250467Z Docker: invalid style HTTP 400
+Test	Build and verify Docker image	2026-12-03T10:48:48.4326209Z Docker: offline HTML matches the source file
+Test	Build and verify Docker image	2026-12-03T10:48:48.4475419Z PaletteServer listening on port 8080
+Test	Upload browser screenshot	2026-12-03T10:48:49.6789498Z Artifact palette-screenshot has been successfully uploaded! Final size is 167257 bytes. Artifact ID is 15710277380
+Package	Upload offline HTML	2026-12-03T10:49:06.1144069Z Artifact palette-html has been successfully uploaded! Final size is 4643 bytes. Artifact ID is 15710642560

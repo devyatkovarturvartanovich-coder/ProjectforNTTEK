@@ -1,8 +1,8 @@
 # Функциональное тестирование
 
-Пять сценариев выполняются в Chromium через Playwright. Каждый сценарий получает отдельный контекст браузера и начинает работу с вновь открытой страницы. Для воспроизводимости в тестовом контексте источник случайного числа фиксирован. [Тесты](../tests/palette.spec.mjs)
+Пять сценариев выполнены в Chromium через Playwright с Java 21. TC-01, TC-02 и TC-04 сверяют новые HEX-коды в интерфейсе с ответом Java API. Каждый сценарий получает отдельный контекст браузера и начинает работу с вновь открытой страницы. Для воспроизводимости в тестовом контексте источник случайного числа фиксирован. [Тесты](../tests/palette.spec.mjs)
 
-Локальный прогон выполнен 3 декабря 2026 года в Chromium Headless. Playwright завершился с результатом `5 passed`. Такой же результат подтверждён в GitHub Actions после исправления. [Журнал локального прогона](evidence/local-tests.log) · [Браузерные тесты на GitHub](https://github.com/devyatkovarturvartanovich-coder/ProjectforNTTEK/actions/runs/47086453035)
+Локальный прогон выполнен 3 декабря 2026 года в Chromium Headless. Playwright завершился с результатом `5 passed`. Первый push Java-версии дал пять успешных тестов в GitHub Actions. [Журнал локального прогона](evidence/local-tests.log) · [Браузерные тесты на GitHub](https://github.com/devyatkovarturvartanovich-coder/ProjectforNTTEK/actions/runs/47088589193)
 
 ## TC-01 Новая палитра
 

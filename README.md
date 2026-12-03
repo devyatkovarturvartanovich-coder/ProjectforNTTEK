@@ -1,6 +1,6 @@
 # Конструктор палитр
 
-Генератор из пяти цветов для презентаций, сайтов и иллюстраций. Можно менять стиль, копировать HEX-коды и сохранять автономную копию.
+Генератор из пяти цветов для презентаций, сайтов и иллюстраций. Можно менять стиль, копировать HEX-коды и сохранять автономную копию. [Открыть в браузере](https://htmlpreview.github.io/?https://github.com/devyatkovarturvartanovich-coder/ProjectforNTTEK/blob/486e9eb959577a24a8083fcac5ee16d15f767647/index.html)
 
 ## Запуск
 
@@ -29,4 +29,4 @@ npm test
 
 После правок разметки или CSS команда `node scripts/build.mjs` обновляет автономный `index.html`.
 
-[Отчёт и материалы практической работы](coursework) · [Конфигурация GitHub Actions](.github/workflows/ci.yml)
+[Скачать отчёт Word](coursework/report.docx) · [Материалы практической работы](coursework) · [Конфигурация GitHub Actions](.github/workflows/ci.yml)
