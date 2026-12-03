@@ -1,0 +1,43 @@
+https://github.com/devyatkovarturvartanovich-coder/ProjectforNTTEK/actions/runs/47085979584
+Test	Run browser tests	2026-12-03T10:26:23.3460412Z   ✓  1 tests/palette.spec.mjs:16:1 › TC-01 creates a new palette of five colors (344ms)
+Test	Run browser tests	2026-12-03T10:26:23.5173293Z   ✓  2 tests/palette.spec.mjs:30:1 › TC-02 applies the chosen palette style (159ms)
+Test	Run browser tests	2026-12-03T10:26:23.6754648Z   ✓  3 tests/palette.spec.mjs:49:1 › TC-03 copies an individual HEX code to the clipboard (145ms)
+Test	Run browser tests	2026-12-03T10:26:23.9243339Z   ✓  4 tests/palette.spec.mjs:58:1 › TC-04 copies all five current HEX codes in order (240ms)
+Test	Run browser tests	2026-12-03T10:26:24.1805198Z   ✓  5 tests/palette.spec.mjs:73:1 › TC-05 opens the downloaded standalone HTML offline (243ms)
+Test	Run browser tests	2026-12-03T10:26:24.2227922Z   5 passed (2.0s)
+Test	Upload browser screenshot	2026-12-03T10:26:25.4459006Z Artifact palette-screenshot has been successfully uploaded! Final size is 167615 bytes. Artifact ID is 15708278575
+Package	Upload offline HTML	2026-12-03T10:26:39.7838939Z Artifact palette-html has been successfully uploaded! Final size is 4038 bytes. Artifact ID is 15708521311
+
+https://github.com/devyatkovarturvartanovich-coder/ProjectforNTTEK/actions/runs/47086194564
+Test	Run browser tests	2026-12-03T10:28:19.7795739Z   ✘  1 tests/palette.spec.mjs:16:1 › TC-01 creates a new palette of five colors (149ms)
+Test	Run browser tests	2026-12-03T10:28:20.3570221Z   ✓  2 tests/palette.spec.mjs:30:1 › TC-02 applies the chosen palette style (202ms)
+Test	Run browser tests	2026-12-03T10:28:20.5046846Z   ✓  3 tests/palette.spec.mjs:49:1 › TC-03 copies an individual HEX code to the clipboard (137ms)
+Test	Run browser tests	2026-12-03T10:28:20.7181064Z   ✓  4 tests/palette.spec.mjs:58:1 › TC-04 copies all five current HEX codes in order (205ms)
+Test	Run browser tests	2026-12-03T10:28:20.9464073Z   ✓  5 tests/palette.spec.mjs:73:1 › TC-05 opens the downloaded standalone HTML offline (221ms)
+Test	Run browser tests	2026-12-03T10:28:20.9732855Z   1) tests/palette.spec.mjs:16:1 › TC-01 creates a new palette of five colors ──────────────────────
+Test	Run browser tests	2026-12-03T10:28:20.9734227Z     Expected length: 6
+Test	Run browser tests	2026-12-03T10:28:20.9734554Z     Received length: 5
+Test	Run browser tests	2026-12-03T10:28:20.9740827Z     Error Context: test-results/palette-TC-01-creates-a-new-palette-of-five-colors/error-context.md
+Test	Run browser tests	2026-12-03T10:28:20.9741492Z   1 failed
+Test	Run browser tests	2026-12-03T10:28:20.9742161Z     tests/palette.spec.mjs:16:1 › TC-01 creates a new palette of five colors ───────────────────────
+Test	Run browser tests	2026-12-03T10:28:20.9742922Z   4 passed (5.1s)
+
+https://github.com/devyatkovarturvartanovich-coder/ProjectforNTTEK/actions/runs/47086453035
+Test	Run browser tests	2026-12-03T10:29:16.4055501Z   ✓  1 tests/palette.spec.mjs:16:1 › TC-01 creates a new palette of five colors (243ms)
+Test	Run browser tests	2026-12-03T10:29:16.5685031Z   ✓  2 tests/palette.spec.mjs:30:1 › TC-02 applies the chosen palette style (151ms)
+Test	Run browser tests	2026-12-03T10:29:16.7221308Z   ✓  3 tests/palette.spec.mjs:49:1 › TC-03 copies an individual HEX code to the clipboard (145ms)
+Test	Run browser tests	2026-12-03T10:29:16.9543335Z   ✓  4 tests/palette.spec.mjs:58:1 › TC-04 copies all five current HEX codes in order (224ms)
+Test	Run browser tests	2026-12-03T10:29:17.1685430Z   ✓  5 tests/palette.spec.mjs:73:1 › TC-05 opens the downloaded standalone HTML offline (204ms)
+Test	Run browser tests	2026-12-03T10:29:17.2119708Z   5 passed (1.7s)
+Test	Upload browser screenshot	2026-12-03T10:29:18.4356618Z Artifact palette-screenshot has been successfully uploaded! Final size is 167626 bytes. Artifact ID is 15708336884
+Package	Upload offline HTML	2026-12-03T10:29:34.3563194Z Artifact palette-html has been successfully uploaded! Final size is 4038 bytes. Artifact ID is 15707489867
+
+https://github.com/devyatkovarturvartanovich-coder/ProjectforNTTEK/actions/runs/47086517343
+Test	Run browser tests	2026-12-03T10:29:43.4465748Z   ✓  1 tests/palette.spec.mjs:16:1 › TC-01 creates a new palette of five colors (365ms)
+Test	Run browser tests	2026-12-03T10:29:43.6692106Z   ✓  2 tests/palette.spec.mjs:30:1 › TC-02 applies the chosen palette style (208ms)
+Test	Run browser tests	2026-12-03T10:29:43.8555377Z   ✓  3 tests/palette.spec.mjs:49:1 › TC-03 copies an individual HEX code to the clipboard (174ms)
+Test	Run browser tests	2026-12-03T10:29:44.1714243Z   ✓  4 tests/palette.spec.mjs:58:1 › TC-04 copies all five current HEX codes in order (302ms)
+Test	Run browser tests	2026-12-03T10:29:44.5044259Z   ✓  5 tests/palette.spec.mjs:73:1 › TC-05 opens the downloaded standalone HTML offline (318ms)
+Test	Run browser tests	2026-12-03T10:29:44.5509249Z   5 passed (2.6s)
+Test	Upload browser screenshot	2026-12-03T10:29:45.9215721Z Artifact palette-screenshot has been successfully uploaded! Final size is 167626 bytes. Artifact ID is 15707649613
+Package	Upload offline HTML	2026-12-03T10:29:56.2905758Z Artifact palette-html has been successfully uploaded! Final size is 4038 bytes. Artifact ID is 15709471826

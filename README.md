@@ -15,7 +15,7 @@
 
 ```bash
 npm ci
-npx playwright install chromium
+npx playwright install --only-shell chromium
 npm test
 ```
 

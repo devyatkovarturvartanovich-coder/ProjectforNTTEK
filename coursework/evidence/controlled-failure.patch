@@ -1,0 +1,9 @@
+diff --git a/tests/palette.spec.mjs b/tests/palette.spec.mjs
+index 03a4496..7a3ace5 100644
+--- a/tests/palette.spec.mjs
++++ b/tests/palette.spec.mjs
+@@ -22,3 +22,3 @@ test("TC-01 creates a new palette of five colors", async ({ page }, testInfo) =>
+   const updated = await codes.allTextContents();
+-  expect(updated).toHaveLength(5);
++  expect(updated).toHaveLength(6);
+   expect(new Set(updated).size).toBe(5);

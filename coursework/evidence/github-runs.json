@@ -1,0 +1,139 @@
+[
+  {
+    "id": 47085979584,
+    "event": "push",
+    "head_sha": "2c1f0c62cdfb71ece1781a0e24026bd5579eaddc",
+    "html_url": "https://github.com/devyatkovarturvartanovich-coder/ProjectforNTTEK/actions/runs/47085979584",
+    "run_started_at": "2026-12-03T10:25:58Z",
+    "updated_at": "2026-12-03T10:26:42Z",
+    "status": "completed",
+    "conclusion": "success",
+    "jobs": [
+      {
+        "name": "Test",
+        "conclusion": "success",
+        "html_url": "https://github.com/devyatkovarturvartanovich-coder/ProjectforNTTEK/actions/runs/47085979584/job/144182015371"
+      },
+      {
+        "name": "Package",
+        "conclusion": "success",
+        "html_url": "https://github.com/devyatkovarturvartanovich-coder/ProjectforNTTEK/actions/runs/47085979584/job/144182301072"
+      }
+    ],
+    "artifacts": [
+      {
+        "id": 15708521311,
+        "name": "palette-html",
+        "size_in_bytes": 4038,
+        "digest": "sha256:98e4468975632c3df5f90c845a830459ba45cffaa58aff2baa609457c9f2b8c8",
+        "expires_at": "2027-03-03T10:25:58Z"
+      },
+      {
+        "id": 15708278575,
+        "name": "palette-screenshot",
+        "size_in_bytes": 167615,
+        "digest": "sha256:ae4ea3072356164c72761d105ff22b953848d362ececcf271b50a941067bd3de",
+        "expires_at": "2027-03-03T10:25:58Z"
+      }
+    ]
+  },
+  {
+    "id": 47086194564,
+    "event": "push",
+    "head_sha": "3f37371e8cec2c2d220ea4f555c5133c09af8c8e",
+    "html_url": "https://github.com/devyatkovarturvartanovich-coder/ProjectforNTTEK/actions/runs/47086194564",
+    "run_started_at": "2026-12-03T10:27:16Z",
+    "updated_at": "2026-12-03T10:28:23Z",
+    "status": "completed",
+    "conclusion": "failure",
+    "jobs": [
+      {
+        "name": "Test",
+        "conclusion": "failure",
+        "html_url": "https://github.com/devyatkovarturvartanovich-coder/ProjectforNTTEK/actions/runs/47086194564/job/144182782112"
+      },
+      {
+        "name": "Package",
+        "conclusion": "skipped",
+        "html_url": "https://github.com/devyatkovarturvartanovich-coder/ProjectforNTTEK/actions/runs/47086194564/job/144183416706"
+      }
+    ],
+    "artifacts": []
+  },
+  {
+    "id": 47086453035,
+    "event": "push",
+    "head_sha": "cc4f20195d94cf6aa904414429cfddae038b8f40",
+    "html_url": "https://github.com/devyatkovarturvartanovich-coder/ProjectforNTTEK/actions/runs/47086453035",
+    "run_started_at": "2026-12-03T10:28:52Z",
+    "updated_at": "2026-12-03T10:29:37Z",
+    "status": "completed",
+    "conclusion": "success",
+    "jobs": [
+      {
+        "name": "Test",
+        "conclusion": "success",
+        "html_url": "https://github.com/devyatkovarturvartanovich-coder/ProjectforNTTEK/actions/runs/47086453035/job/144183709808"
+      },
+      {
+        "name": "Package",
+        "conclusion": "success",
+        "html_url": "https://github.com/devyatkovarturvartanovich-coder/ProjectforNTTEK/actions/runs/47086453035/job/144183989584"
+      }
+    ],
+    "artifacts": [
+      {
+        "id": 15708336884,
+        "name": "palette-screenshot",
+        "size_in_bytes": 167626,
+        "digest": "sha256:4a7812f90a952733f0fc7fbd3e4b19e2b59364a814aeee61c9a5426d9b47f582",
+        "expires_at": "2027-03-03T10:28:52Z"
+      },
+      {
+        "id": 15707489867,
+        "name": "palette-html",
+        "size_in_bytes": 4038,
+        "digest": "sha256:10cc65302dd2274f84aa5913175c62c362763f50d3d8c5a2ec8460c03b17949e",
+        "expires_at": "2027-03-03T10:28:52Z"
+      }
+    ]
+  },
+  {
+    "id": 47086517343,
+    "event": "pull_request",
+    "head_sha": "cc4f20195d94cf6aa904414429cfddae038b8f40",
+    "html_url": "https://github.com/devyatkovarturvartanovich-coder/ProjectforNTTEK/actions/runs/47086517343",
+    "run_started_at": "2026-12-03T10:29:15Z",
+    "updated_at": "2026-12-03T10:29:58Z",
+    "status": "completed",
+    "conclusion": "success",
+    "jobs": [
+      {
+        "name": "Test",
+        "conclusion": "success",
+        "html_url": "https://github.com/devyatkovarturvartanovich-coder/ProjectforNTTEK/actions/runs/47086517343/job/144183940586"
+      },
+      {
+        "name": "Package",
+        "conclusion": "success",
+        "html_url": "https://github.com/devyatkovarturvartanovich-coder/ProjectforNTTEK/actions/runs/47086517343/job/144184258308"
+      }
+    ],
+    "artifacts": [
+      {
+        "id": 15709471826,
+        "name": "palette-html",
+        "size_in_bytes": 4038,
+        "digest": "sha256:ebbd2b4a536c00400e648b674d99cee8d871b46bf0e189e49b0f0c1ec4a7be6f",
+        "expires_at": "2027-03-03T10:29:16Z"
+      },
+      {
+        "id": 15707649613,
+        "name": "palette-screenshot",
+        "size_in_bytes": 167626,
+        "digest": "sha256:b174c84087bd85ff08fe87adf8328e0bc8cf9ad3e6078ad7eb055cbe6589400b",
+        "expires_at": "2027-03-03T10:29:16Z"
+      }
+    ]
+  }
+]
